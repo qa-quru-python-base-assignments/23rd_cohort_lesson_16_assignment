@@ -1,0 +1,28 @@
+[project]
+name = "23rd-cohort-lesson-16-assignment"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Waldemar",email = "vladdigen@icloud.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14,<4.0"
+dependencies = [
+    "selene (>=2.0.0rc9,<3.0.0)",
+    "pytest (>=9.0.2,<10.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "23rd_cohort_lesson_16_assignment", from = "src"}]
+
+[tool.poetry.dependencies]
+selene = {allow-prereleases = true}
+pytest = {allow-prereleases = true}
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pylint (>=4.0.4,<5.0.0)"
+]
